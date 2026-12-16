@@ -1,0 +1,13 @@
+.git
+.DS_Store
+.bundle
+.env
+.env.*
+!.env.example
+config/master.key
+config/credentials/*.key
+storage
+tmp
+log
+vendor/bundle
+node_modules
