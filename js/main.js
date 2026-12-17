@@ -16,13 +16,17 @@ function mainImage(w) {
   return allImages(w)[0] || "";
 }
 
+function thumbImage(src) {
+  return src.replace("/large/", "/thumbs/");
+}
+
 function renderList() {
   const el = document.getElementById("work-list");
   if (!el) return;
   el.innerHTML = WORKS.map((w, i) => `
     <div class="col-6 col-md-4 col-lg-3">
       <a class="work" href="work.html?id=${w.id}">
-        <div class="frame"><img src="${mainImage(w)}" alt="${w.title}" loading="lazy"></div>
+        <div class="frame"><img src="${thumbImage(mainImage(w))}" alt="${w.title}" loading="lazy"></div>
         <div class="meta">
           <div><h3>${w.title}</h3><div class="sub">${w.medium}</div></div>
           <span class="num">${pad(i + 1)}</span>
@@ -42,7 +46,7 @@ function renderDetail() {
     <div class="gallery">
       ${imgs.map((src, n) => `
         <button type="button" class="thumb${n === 0 ? " is-active" : ""}" data-src="${src}" aria-label="View image ${n + 1} of ${imgs.length}" aria-pressed="${n === 0}">
-          <img src="${src}" alt="">
+          <img src="${thumbImage(src)}" alt="">
         </button>`).join("")}
     </div>` : "";
   document.title = `${w.title} — Eric Shull`;
