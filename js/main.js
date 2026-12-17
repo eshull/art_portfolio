@@ -1,12 +1,28 @@
 const pad = n => String(n).padStart(2, "0");
 
+function allImages(w) {
+  const extras = Array.isArray(w.images) ? w.images : [];
+  const seen = new Set();
+  const out = [];
+  for (const src of [w.image, ...extras]) {
+    if (!src || seen.has(src)) continue;
+    seen.add(src);
+    out.push(src);
+  }
+  return out;
+}
+
+function mainImage(w) {
+  return allImages(w)[0] || "";
+}
+
 function renderList() {
   const el = document.getElementById("work-list");
   if (!el) return;
   el.innerHTML = WORKS.map((w, i) => `
     <div class="col-6 col-md-4 col-lg-3">
       <a class="work" href="work.html?id=${w.id}">
-        <div class="frame"><img src="${w.image}" alt="${w.title}" loading="lazy"></div>
+        <div class="frame"><img src="${mainImage(w)}" alt="${w.title}" loading="lazy"></div>
         <div class="meta">
           <div><h3>${w.title}</h3><div class="sub">${w.medium}</div></div>
           <span class="num">${pad(i + 1)}</span>
@@ -14,10 +30,6 @@ function renderList() {
       </a>
     </div>`).join("");
   document.getElementById("work-count").textContent = `${WORKS.length} pieces`;
-  const featured = WORKS[0];
-  const hero = document.getElementById("hero-art");
-  hero.innerHTML = `<a href="work.html?id=${featured.id}"><img src="${featured.image}" alt="${featured.title}">
-    <figcaption>${featured.title}, ${featured.year} — ${featured.medium}</figcaption></a>`;
 }
 
 function renderDetail() {
@@ -25,10 +37,21 @@ function renderDetail() {
   if (!el) return;
   const i = Math.max(0, WORKS.findIndex(w => w.id === new URLSearchParams(location.search).get("id")));
   const w = WORKS[i], prev = WORKS[(i - 1 + WORKS.length) % WORKS.length], next = WORKS[(i + 1) % WORKS.length];
+  const imgs = allImages(w);
+  const gallery = imgs.length > 1 ? `
+    <div class="gallery">
+      ${imgs.map((src, n) => `
+        <button type="button" class="thumb${n === 0 ? " is-active" : ""}" data-src="${src}" aria-label="View image ${n + 1} of ${imgs.length}" aria-pressed="${n === 0}">
+          <img src="${src}" alt="">
+        </button>`).join("")}
+    </div>` : "";
   document.title = `${w.title} — Eric Shull`;
   el.innerHTML = `
     <div class="row g-5 align-items-start">
-      <div class="col-lg-7"><div class="art fade-in"><img src="${w.image}" alt="${w.title}"></div></div>
+      <div class="col-lg-7">
+        <div class="art fade-in"><img id="detail-image" src="${mainImage(w)}" alt="${w.title}"></div>
+        ${gallery}
+      </div>
       <div class="col-lg-5 fade-in" style="animation-delay:.15s">
         <div class="eyebrow">No. ${pad(i + 1)} &middot; ${w.year}</div>
         <h1>${w.title}</h1>
@@ -42,6 +65,17 @@ function renderDetail() {
       <a href="work.html?id=${prev.id}"><small>&larr; Previous</small>${prev.title}</a>
       <a href="work.html?id=${next.id}" class="text-end"><small>Next &rarr;</small>${next.title}</a>
     </div>`;
+  const picture = document.getElementById("detail-image");
+  el.querySelectorAll(".thumb").forEach(btn => {
+    btn.addEventListener("click", () => {
+      picture.src = btn.dataset.src;
+      el.querySelectorAll(".thumb").forEach(other => {
+        const on = other === btn;
+        other.classList.toggle("is-active", on);
+        other.setAttribute("aria-pressed", String(on));
+      });
+    });
+  });
 }
 renderList();
 renderDetail();

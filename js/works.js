@@ -1,30 +1,104 @@
-// Add or edit pieces here. `image` can be any path/URL; the list and detail pages update automatically.
+// Add or edit pieces here. The list and detail pages update automatically.
+// `image` is the main image (grid and the first view on the detail page).
+// `images` is an optional list of extra views, shown under the main image. Omit it for a single image.
+// Main files are the ones without a _2, _3, … suffix. Numbered files are extra views of that piece.
 window.WORKS = [
-  { id: "tide-study", title: "Tide Study", year: 2025, medium: "Gouache on paper", size: "24 × 30 in", image: "assets/tide-study.svg",
-    blurb: "Six bands of water, one low sun.",
-    text: ["Painted over a week of early mornings at the shoreline, Tide Study tracks how colour thins out as it travels from deep water to sand.", "Each band was laid down wet-on-wet and left to bleed slightly into its neighbour, so the horizon never quite settles."] },
-  { id: "ember-field", title: "Ember Field", year: 2025, medium: "Acrylic on canvas", size: "30 × 30 in", image: "assets/ember-field.svg",
-    blurb: "Overlapping heat on a bruised dark ground.",
-    text: ["A field of translucent discs glowing against near-black, built from dozens of thin glazes.", "I wanted the feeling of looking at a fire from across a valley: no single flame, only warmth accumulating."] },
-  { id: "quiet-geometry", title: "Quiet Geometry", year: 2024, medium: "Oil on linen", size: "20 × 25 in", image: "assets/quiet-geometry.svg",
-    blurb: "Five arches, rising like a slow scale.",
-    text: ["A study in rhythm and restraint. Five arched forms climb in height, each in a muted earth tone drawn from a Lisbon courtyard.", "The shadow at the base is barely there — just enough to ground the shapes."] },
-  { id: "nocturne-in-blue", title: "Nocturne in Blue", year: 2024, medium: "Ink & gouache on board", size: "18 × 18 in", image: "assets/nocturne-in-blue.svg",
-    blurb: "Night sky as a field of drifting lines.",
-    text: ["Dozens of hand-drawn ribbons of blue shift from midnight to dawn, with a small crescent holding the corner.", "Made as a response to a winter of insomnia and long walks."] },
-  { id: "paper-garden", title: "Paper Garden", year: 2023, medium: "Cut paper collage", size: "22 × 28 in", image: "assets/paper-garden.svg",
-    blurb: "A garden assembled from hand-cut leaves.",
-    text: ["Each leaf was painted, cut, and arranged intuitively, with no sketch beforehand.", "The result is a garden that feels half remembered and half invented."] },
-  { id: "horizon-lines", title: "Horizon Lines", year: 2023, medium: "Screenprint, edition of 40", size: "36 × 24 in", image: "assets/horizon-lines.svg",
-    blurb: "Stripes of dusk with a pale, rising moon.",
-    text: ["A five-colour screenprint printed with the help of a local studio.", "The stripes shift in height from print to print as the paper stretched, so no two in the edition match exactly."] },
-  { id: "small-hours", title: "Small Hours", year: 2022, medium: "Acrylic on panel", size: "16 × 20 in", image: "assets/small-hours.svg",
-    blurb: "A city grid of windows, some still lit.",
-    text: ["Painted at night from memory of a view across an apartment courtyard.", "Each square is a life I will never know the details of, only the glow."] },
-  { id: "orchard-memory", title: "Orchard Memory", year: 2022, medium: "Ink on paper", size: "24 × 24 in", image: "assets/orchard-memory.svg",
-    blurb: "Spirals of ink, like rings in a cut tree.",
-    text: ["Pen spirals layered in warm reds and pinks, inspired by my grandfather's orchard and the rings in the stumps he left behind.", "Drawn slowly, in a single sitting per spiral."] },
-  { id: "deschutes", title: "Deschutes", year: 2014, medium: "Oil on Canvas", size: "24 × 36 in", image: "assets/deschutes_painting.jpg",
-    blurb: "Fall on the Deschutes.",
-    text: ["Golden hills glowing over deep wide water."] }
+  {
+    id: "dry-deschutes", title: "Dry Deschutes", year: "", medium: "", size: "",
+    image: "assets/dry_deschutes.png",
+    images: ["assets/dry_deschutes_2.png", "assets/dry_deschutes_3.png", "assets/dry_deschutes_4.png", "assets/dry_deschutes_5.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "dechutes-atmospheric", title: "Dechutes Atmospheric", year: "", medium: "", size: "",
+    image: "assets/dechutes_atmospheric.png",
+    images: ["assets/dechutes_atmospheric_2.png", "assets/dechutes_atmospheric_3.png", "assets/dechutes_atmospheric_4.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "deschutes-loose", title: "Deschutes Loose", year: "", medium: "", size: "",
+    image: "assets/deschutes_loose.png",
+    images: ["assets/deschutes_loose_2.png", "assets/deschutes_loose_3.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "evening-hayfield", title: "Evening Hayfield", year: "", medium: "", size: "",
+    image: "assets/evening_hayfield.png",
+    images: ["assets/evening_hayfield_2.png", "assets/evening_hayfield_3.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "lassen-evening", title: "Lassen Evening", year: "", medium: "", size: "",
+    image: "assets/lassen_evening.png",
+    images: ["assets/lassen_evening_2.png", "assets/lassen_evening_3.png", "assets/lassen_evening_4.png", "assets/lassen_evening_5.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "late-harvest", title: "Late Harvest", year: "", medium: "", size: "",
+    image: "assets/late_harvest.png",
+    images: ["assets/late_harvest_2.png", "assets/late_harvest_3.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "monterey-cypress", title: "Monterey Cypress", year: "", medium: "", size: "",
+    image: "assets/monterey_cypress.png",
+    images: ["assets/monterey_cypress_2.png", "assets/monterey_cypress_3.png", "assets/monterey_cypress_4.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "ocean-spray", title: "Ocean Spray", year: "", medium: "", size: "",
+    image: "assets/ocean_spray.png",
+    images: ["assets/ocean_spray_2.png", "assets/ocean_spray_3.png", "assets/ocean_spray_4.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "shady-creek", title: "Shady Creek", year: "", medium: "", size: "",
+    image: "assets/shady_creek.png",
+    images: ["assets/shady_creek_2.png", "assets/shady_creek_3.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "southwest-sunset", title: "Southwest Sunset", year: "", medium: "", size: "",
+    image: "assets/southwest_sunset.png",
+    images: ["assets/southwest_sunset_2.png", "assets/southwest_sunset_3.png", "assets/southwest_sunset_4.png", "assets/southwest_sunset_5.png", "assets/southwest_sunset_6.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "southwest-twilight", title: "Southwest Twilight", year: "", medium: "", size: "",
+    image: "assets/southwest_twilight.png",
+    images: ["assets/southwest_twilight_2.png", "assets/southwest_twilight_3.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "stormy-carmel", title: "Stormy Carmel", year: "", medium: "", size: "",
+    image: "assets/stormy_carmel.png",
+    images: ["assets/stormy_carmel_2.png", "assets/stormy_carmel_3.png", "assets/stormy_carmel_4.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "vineyard-hills", title: "Vineyard Hills", year: "", medium: "", size: "",
+    image: "assets/vineyard_hills.png",
+    images: ["assets/vineyard_hills_2.png", "assets/vineyard_hills_3.png"],
+    blurb: "",
+    text: []
+  },
+  {
+    id: "abandoned-castle", title: "Abandoned Castle", year: "", medium: "", size: "",
+    image: "assets/abandoned_castle.png",
+    images: ["assets/abandoned_castle_2.png", "assets/abandoned_castle_3.png", "assets/abandoned_castle_4.png", "assets/abandoned_castle_5.png"],
+    blurb: "",
+    text: []
+  },
 ];
