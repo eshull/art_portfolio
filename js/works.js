@@ -8,7 +8,7 @@ window.WORKS = [
     title: "Dry Deschutes",
     year: "2012",
     medium: "Oil on Canvas",
-    size: "",
+    size: "25 x 37 inches",
     image: "assets/large/dry_deschutes.jpg",
     images: ["assets/large/dry_deschutes_2.jpg", "assets/large/dry_deschutes_3.jpg", "assets/large/dry_deschutes_4.jpg", "assets/large/dry_deschutes_5.jpg"],
     blurb: "Dry Summer Grass and the Wild Deschutes River",
@@ -100,8 +100,9 @@ window.WORKS = [
     size: "24 x 36 inches",
     image: "assets/large/southwest_twilight.jpg",
     images: ["assets/large/southwest_twilight_2.jpg", "assets/large/southwest_twilight_3.jpg"],
-    blurb: "",
-    text: []
+    blurb: "Lost in the Desert",
+    text: ["The last light of the evening on Teddy Bear Cholla cacti. I really leaned into the earth tones for a nice contrast against the colorful sunset sky.",
+          "Feels like you are lost in the desert in the best possible way."]
   },
 
   {
@@ -112,8 +113,9 @@ window.WORKS = [
     size: "30 x 40 inches",
     image: "assets/large/vineyard_hills.jpg",
     images: ["assets/large/vineyard_hills_2.jpg", "assets/large/vineyard_hills_3.jpg"],
-    blurb: "",
-    text: []
+    blurb: "Among the Vineyards in the Last Light",
+    text: ["Visiting Los Olivos in Southern California made a huge impression on me. The mix of Oaks and Olive trees among the many vineyards gave me a familiar feeling of home.",
+      "This painting is a representation of how it felt being in some of the valleys looking up surrounded by vineyards, hiding at times within the vines themselves."]
   },
   {
     id: "abandoned-castle",
@@ -123,8 +125,9 @@ window.WORKS = [
     size: "30 x 30 inches",
     image: "assets/large/abandoned_castle.jpg",
     images: ["assets/large/abandoned_castle_2.jpg", "assets/large/abandoned_castle_3.jpg", "assets/large/abandoned_castle_4.jpg", "assets/large/abandoned_castle_5.jpg"],
-    blurb: "",
-    text: []
+    blurb: "History Frozen in Time",
+    text: ["I love abandoned architecture and history, and this painting really hit both of these ideas for me. The soft serene snow added a layer of mystery as well. I loved playing with the depth of the painting with the faded trees in the background. Feels like a place frozen in time.",
+            "I kept the palette limited to Pthalo Green and it's complement Quinacridone Magenta to create interesting neutrals."]
   },
   {
     id: "shady-creek",
@@ -135,38 +138,41 @@ window.WORKS = [
     image: "assets/large/shady_creek.jpg",
     images: ["assets/large/shady_creek_2.jpg", "assets/large/shady_creek_3.jpg"],
     blurb: "",
-    text: []
+    text: ["Love to visit a small creek during the summer months. The air is cool and damp after hiking through the dry forest. This creek was shaded by the thick canopy with a break in the distance that created a lovely glow to the trees in the background.",
+            "Lots of greens and earth tones with a pop of magenta and blue to keep things fresh. I opted to keep this painting more on the expressive side."]
   },
   {
-    id: "dechutes-atmospheric", title: "Dechutes Atmospheric",
+    id: "deschutes-atmospheric",
+    title: "Deschutes Atmospheric",
     year: "2025",
     medium: "Oil on Linen",
     size: "30 x 40 inches",
-    image: "assets/large/dechutes_atmospheric.jpg",
-    images: ["assets/large/dechutes_atmospheric_2.jpg", "assets/large/dechutes_atmospheric_3.jpg", "assets/large/dechutes_atmospheric_4.jpg"],
-    blurb: "",
-    text: []
+    image: "assets/large/deschutes_atmospheric.jpg",
+    images: ["assets/large/deschutes_atmospheric_2.jpg", "assets/large/deschutes_atmospheric_3.jpg", "assets/large/deschutes_atmospheric_4.jpg"],
+    blurb: "Deschutes River on an Overcast Spring Day",
+    text: ["Visited the Deschutes River in March when the grass is still dry from last year but the moss underneath gives a bright green glow. Everything had a grey haze with a very still atmosphere.",
+      "Naples Yellow does most of the heavy lifting here. I used purple and Pthalo green to capture the subdued overcast light. Lots of earthy greens to capture the wet mossy hills."]
   },
   {
     id: "deschutes-loose",
-    title: "Deschutes Loose",
+    title: "Deschutes Expressive",
     year: "2024",
     medium: "Oil on Canvas",
     size: "24 x 36 inches",
     image: "assets/large/deschutes_loose.jpg",
     images: ["assets/large/deschutes_loose_2.jpg", "assets/large/deschutes_loose_3.jpg"],
-    blurb: "",
-    text: []
+    blurb: "Movement in the Grass",
+    text: ["A looser interpretation of an overcast Spring day at the Deschutes River. I love the motion and texture within the grass and hills."]
   },
   {
     id: "evening-hayfield",
     title: "Evening Hayfield",
     year: "2025",
     medium: "Oil on Linen",
-    size: "24 x 36 inches",
+    size: "22 x 28 inches",
     image: "assets/large/evening_hayfield.jpg",
     images: ["assets/large/evening_hayfield_2.jpg", "assets/large/evening_hayfield_3.jpg"],
-    blurb: "",
-    text: []
+    blurb: "Fall Sky in Texas",
+    text: ["The evening sky in Texas takes on a very particular gradient of colors in the fall. I would drive by this field often and enjoy the dotted hay bales on the straw color fields with the beautiful sky tones in the background."]
   },
 ];
